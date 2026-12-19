@@ -1,0 +1,84 @@
+# rlibtorrent Software License Agreement (Proprietary — All Rights Reserved)
+
+**Required Notice:** Copyright © 2026 LunarWerx LLC. All Rights Reserved.
+
+---
+
+## Plain-English Summary
+
+*(This summary is for convenience only. The Binding Terms below govern.)*
+
+- **Free for personal and qualified non-profit non-commercial use:** You may download, compile, and run `rlibtorrent` at home for personal, hobby, study, or private entertainment purposes, or inside a qualified non-profit organization (a registered charity, accredited school or educational institution, or non-profit public research body) for non-commercial purposes, free of charge.
+- **Commercial, business, and government use requires a paid license:** Any use by a business, for-profit organization, freelancer doing paid work, seedbox or managed-download provider, commercial product or appliance vendor, or government office or agency requires a separate written commercial license from **LunarWerx LLC** (see [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md) and <https://rlib.lunarwerx.com/business>).
+- **Proprietary — All Rights Reserved:** `rlibtorrent` is proprietary software, not open source or source-available. You may not redistribute, resell, sublicense, modify, reverse engineer, host as a commercial service, or remove notices without express written permission from LunarWerx LLC.
+
+---
+
+## Binding Terms
+
+### 1. Definitions
+
+- **"Licensor"** means **LunarWerx LLC**, a Missouri limited liability company.
+- **"Software"** means the `rlibtorrent` engine, SDK, source code, object code, compiled binaries, libraries, headers, documentation, and any updates or patches provided by Licensor under this Agreement.
+- **"You"** (or **"Licensee"**) means the individual or legal entity downloading, installing, compiling, linking, embedding, or otherwise using the Software.
+- **"Personal Non-Commercial Use"** means use by an individual solely for personal, household, hobby, private study, or private entertainment purposes, with no direct or indirect commercial advantage, revenue generation, or paid work.
+- **"Qualified Non-Profit Organization"** means a duly registered non-profit charity, accredited school or educational institution, or non-profit public research institution operating strictly for non-commercial public, charitable, or educational purposes. For clarity, for-profit entities, sole proprietors or freelancers performing paid work, commercial enterprises, and government offices or agencies are **not** Qualified Non-Profit Organizations.
+- **"Commercial Use"** means any use other than Personal Non-Commercial Use or non-commercial internal use by a Qualified Non-Profit Organization, including without limitation: (a) use by any business, company, partnership, or for-profit organization (including internal staff use); (b) use by any freelancer or contractor in connection with paid work; (c) use by any government office, agency, or public-sector authority; (d) operating a seedbox, hosting service, or managed-download service; or (e) embedding, linking, bundling, or distributing the Software in any commercial application, device, NAS, or appliance.
+
+### 2. Grant of License
+
+Subject to Your strict compliance with all terms and conditions of this Agreement:
+
+1. **Free Tier (Personal & Qualified Non-Profit Non-Commercial Use).** Licensor grants You a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to install, compile, and use the Software solely for Personal Non-Commercial Use or, if You are a Qualified Non-Profit Organization, solely for internal non-commercial charitable, educational, or public research purposes.
+2. **Commercial / Business / Government License.** Any Commercial Use requires a separate paid written commercial license agreement executed with Licensor (see [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md) and <https://rlib.lunarwerx.com/business>). Commercial terms, fees, and deployment scope are governed by that separate agreement. No license is granted for Commercial Use under this free tier.
+
+### 3. Restrictions
+
+Except as expressly authorized in writing by Licensor in a separate commercial license agreement, You shall **not**:
+
+1. Copy, reproduce, distribute, publish, sell, resell, rent, lease, lend, sublicense, or otherwise transfer the Software (in source or binary form) to any third party;
+2. Host, operate, or make the Software available as a hosted service, Software-as-a-Service (SaaS), managed-download service, or time-sharing bureau for third parties;
+3. Modify, adapt, translate, or create derivative works based on the Software, except to the extent strictly necessary for Your own permitted Personal Non-Commercial Use or permitted internal Qualified Non-Profit non-commercial use without redistribution;
+4. Decompile, disassemble, or otherwise reverse engineer any compiled form of the Software, except to the limited extent expressly permitted by mandatory applicable law notwithstanding contractual prohibition;
+5. Bypass, disable, tamper with, or circumvent any license check, entitlement control, or technical limitation in the Software or any product built upon it; or
+6. Remove, alter, obscure, or omit any copyright notice, trademark, proprietary legend, or the **Required Notice** line from any copy or portion of the Software.
+
+### 4. Updates & Version Retirement
+
+Licensor may from time to time release updates, patches, or new versions of the Software, or retire, deprecate, or discontinue support for earlier versions, at its sole discretion. Nothing in this Agreement obligates Licensor to provide updates, maintenance, technical support, or continued availability of any version.
+
+### 5. Ownership (All Rights Reserved)
+
+The Software is licensed, not sold. Licensor retains all right, title, and interest in and to the Software, including all copyrights, patents, trade secrets, trademarks, and other intellectual property rights worldwide. All rights not expressly granted to You in this Agreement are reserved by LunarWerx LLC.
+
+### 6. Third-Party Components
+
+The Software relies on third-party libraries and components that are governed by their own respective open-source or permissive licenses. Nothing in this Agreement limits Your rights or obligations under those third-party licenses solely with respect to those unmodified third-party components.
+
+### 7. Termination
+
+This Agreement is effective until terminated. Your rights under this Agreement terminate automatically and immediately without notice if You fail to comply with any term or condition of this Agreement or use the Software outside the scope of Your granted license. Upon termination, You must immediately cease all use of the Software and destroy all copies in Your possession or control. Sections 1, 3, 5, 6, 7, 8, 9, 10, and 11 survive termination.
+
+### 8. Disclaimer of Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. LICENSOR DISCLAIMS ALL WARRANTIES, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION ANY IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, QUIET ENJOYMENT, AND NON-INFRINGEMENT.
+
+### 9. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE DAMAGES, OR ANY LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR BUSINESS INTERRUPTION, ARISING OUT OF OR RELATED TO THIS AGREEMENT OR THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES AND REGARDLESS OF THE THEORY OF LIABILITY. IN NO EVENT SHALL LICENSOR'S AGGREGATE LIABILITY UNDER THIS AGREEMENT EXCEED THE AMOUNT YOU ACTUALLY PAID LICENSOR FOR THE SOFTWARE IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM (OR TEN U.S. DOLLARS ($10.00) IF YOU USED THE SOFTWARE FREE OF CHARGE).
+
+### 10. Governing Law
+
+This Agreement is governed by and construed in accordance with the laws of the State of Missouri, United States of America, without regard to its conflict-of-laws principles. Any dispute arising out of or relating to this Agreement shall be brought exclusively in the state or federal courts located in the State of Missouri, and You consent to personal jurisdiction and venue in those courts.
+
+### 11. Contact & Commercial Licensing
+
+For commercial, business, OEM, or government licensing inquiries, please review [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md) or contact LunarWerx LLC:
+
+- Web: <https://rlib.lunarwerx.com/business>
+- Contact: <https://lunarwerx.com/#contact>
+- Email: `contact@lunarwerx.com`
+
+---
+
+Required Notice: Copyright © 2026 LunarWerx LLC. All Rights Reserved.

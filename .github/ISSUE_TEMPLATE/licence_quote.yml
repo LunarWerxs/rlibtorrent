@@ -1,0 +1,18 @@
+name: Commercial SDK License Quote
+description: Request a commercial SDK or OEM license for rlibtorrent
+title: "[License]: "
+labels: ["licensing"]
+body:
+  - type: input
+    id: org
+    attributes:
+      label: Organization Name
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Use Case & Scale
+      description: Tell us whether you are embedding rlibtorrent in a product, running a commercial service/seedbox, or licensing an appliance.
+    validations:
+      required: true

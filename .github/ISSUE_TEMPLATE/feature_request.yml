@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest a BitTorrent engine capability or SDK improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like rlibtorrent to support?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - BitTorrent protocol / trackers / DHT
+        - Transport (TCP / uTP / MSE)
+        - Storage / hashing / performance
+        - qBittorrent-compatible Web API
+        - Rust SDK / C API bindings
+        - Other
+    validations:
+      required: true
