@@ -4,7 +4,7 @@
 
 ### Native Rust BitTorrent engine and SDK powering [rbittorrent](https://github.com/LunarWerxs/rbittorrent).
 
-Built from scratch to replace `libtorrent` for desktop, server, NAS, and embedded workloads — fast at 10,000+ torrents with tiny memory usage.
+Built from scratch to replace `libtorrent` for desktop, server, NAS, and embedded workloads: fast at 10,000+ torrents with tiny memory usage.
 
 [![Built with Rust](https://img.shields.io/badge/Rust-DEA584?logo=rust&logoColor=222)](https://rlib.lunarwerx.com/)
 [![Platforms](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0078D6)](https://rlib.lunarwerx.com/)
@@ -30,7 +30,7 @@ Built from scratch to replace `libtorrent` for desktop, server, NAS, and embedde
 
 ## Verified Benchmarks
 
-Measured inside **[rbittorrent](https://github.com/LunarWerxs/rbittorrent)** — full raw CSVs and scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
+Measured inside **[rbittorrent](https://github.com/LunarWerxs/rbittorrent)**; full raw CSVs and scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
 
 - **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures vs qBittorrent, Transmission, Deluge, and rTorrent (zero errors/timeouts across all five clients).
   - 10,000-torrent idle memory: **63.6 MiB** · List fetch: **3.1 ms** · 512 MiB seeding goodput: **149.1 MB/s**
@@ -44,7 +44,7 @@ This repository hosts public documentation, licensing, benchmarks, and the issue
 
 ## Licensing
 
-- **Proprietary — All Rights Reserved** by **LunarWerx LLC**: see [LICENSE](LICENSE).
+- **Proprietary, All Rights Reserved** by **LunarWerx LLC**: see [LICENSE](LICENSE).
 - Free for personal and qualified non-profit use when run inside official `rbittorrent` builds.
 - Commercial SDK, OEM, seedbox, and enterprise licensing: see [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md) and [rbt.lunarwerx.com/business](https://rbt.lunarwerx.com/business).
 - Third-party components: [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
