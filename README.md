@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/icon.svg" width="112" alt="rlibtorrent icon">
+
 # rlibtorrent
 
 ### Native Rust BitTorrent engine and SDK powering [rbittorrent](https://github.com/LunarWerxs/rbittorrent).
@@ -35,11 +37,9 @@ Built from scratch to replace `libtorrent` for desktop, server, NAS, and embedde
 
 Measured inside **[rbittorrent](https://github.com/LunarWerxs/rbittorrent)**; full raw CSVs and scripts are published at **[rbt.lunarwerx.com/#race](https://rbt.lunarwerx.com/#race)** ([test method](https://rbt.lunarwerx.com/method)):
 
-- **Linux five-client campaign (Ubuntu 24.04):** Leads **21 of 28** measures vs qBittorrent, Transmission, Deluge, and rTorrent (zero errors/timeouts across all five clients).
-  - 10,000-torrent idle memory: **63.6 MiB** · List fetch: **3.1 ms** · 512 MiB seeding goodput: **149.1 MB/s**
-- **Windows 10,000-torrent campaign (Windows Server 2025):** Leads **9 of 12** measures vs qBittorrent, Transmission, and Deluge.
-  - Idle memory: **74.9 MiB** · List fetch: **2.7 ms** · Full 10k restart: **1.02 s**
-- **Windows paired comparisons:** **149 of 150** wins (**140 of 150** targets met), including **2.38×** qBittorrent's median download speed on public swarms.
+- **Linux five-client campaign (Ubuntu 24.04):** Leads **15 of the 21** measures that compare fairly, vs qBittorrent, Transmission, Deluge, and rTorrent (zero errors/timeouts across all five clients).
+  - 10,000-torrent idle memory: **63.6 MiB** · 512 MiB seeding goodput: **149.1 MB/s**
+- **Windows paired comparisons:** **95 of 96** fair paired wins, including **2.38×** qBittorrent's median download speed on public swarms.
 
 </details>
 
